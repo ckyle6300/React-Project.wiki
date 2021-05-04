@@ -1,10 +1,9 @@
 ## Frontend Routes
-- `/home` -> homepage
+- `/` -> homepage
 - `/login` -> login page
 - `/signup` -> signup page
 - `/crypto/:id` -> Individual Crypto page
 - `/portfolio -> portfolio
-- `/watchlist` -> watchlist
 
 ## API Routes
 - `/api/crypto` -> get every crypto coin info
