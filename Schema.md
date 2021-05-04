@@ -6,14 +6,13 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
 | fullName       | varchar   | not null              |
-| picture        | url       |                       |
 | email          | email     | unique, not null      |
 | hashedPassword | varchar   | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
-* Sequelize `belongsToMany` `Crypto` through `Portfolio` association 
-* Sequelize `belongsToMany` `Crypto` through `Watchlist` association  
+* Users `belongsToMany` `Crypto` through `Portfolio` association 
+* Users `belongsToMany` `Crypto` through `Watchlist` association  
 
 
 ## Crypto
@@ -24,12 +23,11 @@
 | Name        | varchar   | not null              |
 | description | text      |                       |
 | abrv_name   | varchar   | not null              |
-| price       | integer   | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
-* Sequelize `belongsToMany` `Users` through `Portfolio` association  
-* Sequelize `belongsToMany` `Users` through `Watchlist` association
+* Crypto `belongsToMany` `Users` through `Portfolio` association  
+* Crypto `belongsToMany` `Users` through `Watchlist` association
 
 ## Portfolio
 
@@ -37,7 +35,8 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
 | user_id        | integer   | not null              |
-| amount         | integer   | not null              |
+| # of shares    | integer   | not null              |
+| buying Price   | integer   | not null              |
 | crypto_id      | integer   |                       |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
